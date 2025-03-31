@@ -11,8 +11,8 @@ There are 2 endpoints:
     * PUT /employees/{id}
     * DELETE /employees/{id}
 
-Index ("/")
-** GET
+* Index ("/")
+    * GET
 
 # Details
 
