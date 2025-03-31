@@ -23,12 +23,12 @@ The employees endpoint with GET is for getting all employees that are stored in 
 
 ### POST /employees
 The employees endpoint with POST is for creating a new employee.  Sample body:
-`
-{
-    "firstName" : "John",
-    "lastName" : "Smith",
-    "organization" : {
-        "name" : "Pawnee Parks and Recreation"
-    }
-}
+
+>{
+>    "firstName" : "John",
+>    "lastName" : "Smith",
+>    "organization" : {
+>        "name" : "Pawnee Parks and Recreation"
+>    }
+>}
 `
