@@ -5,11 +5,11 @@ This article is designed to illustrate the endpoints of this sample Spring Boot 
 # Summary
 There are 2 endpoints:
 * Employees
-** GET /employees
-** POST /employees
-** GET /employees/{id}
-** PUT /employees/{id}
-** DELETE /employees/{id}
+    * GET /employees
+    * POST /employees
+    * GET /employees/{id}
+    * PUT /employees/{id}
+    * DELETE /employees/{id}
 
 Index ("/")
 ** GET
